@@ -1,0 +1,26 @@
+# student1 = [40, 50, 30]
+# sum_of_marks = sum(student1)
+# totalsub = len(student1)
+# average = sum_of_marks/totalsub
+# print("average marks of student1:" , average)
+
+# student2 = [70, 50, 90]
+# sum_of_marks = sum(student2)
+# totalsub = len(student2)
+# average = sum_of_marks/totalsub
+# print("average marks of student2:" , average)
+
+
+# def sum(a, b):
+#     c = a + b
+#     print("sum is :", c)
+
+# sum(5, 10)  
+
+def xyz(a, b):
+    a = 10
+    b = 20
+    c = a + b 
+    return 
+x = xyz(10 , 30)
+print(x)
