@@ -1,0 +1,82 @@
+# mylist = ["ankit" , 33 , "rana"]
+# print(mylist[1])
+
+# slicing
+# print (mylist[1:2:1])
+
+# range
+# a = list(range(1,100,20))
+# print(a)
+
+# creating list using for loop and range ()
+ 
+# list = list(range(1,10,3))
+# print(list)
+# for i in list :
+#      print (i)
+# print()
+
+# operations append , delete , update 
+# list = [1,2,3,4,5]
+# # print(list)
+# # # list.append(6)
+# # # print(list)
+
+# # # list[0] = "rana"
+# # # print(list)
+
+# # del list [3]
+# # print(list)
+
+# # list reverse 
+# list.reverse()
+# print(list)
+
+# sum of entered numbers 
+# def sum():
+#     list = []
+#     user = int(input("enter how many no. you want = "))
+#     for i in range(user) :
+#         choice = int(input(f"enter element {i}= "))
+#         list.append(choice)
+#     print(list)
+
+#     total = 0
+#     for i in range(len(list)):
+#         total = total + list[i]
+
+#     return f"total is {total}"
+
+# s = sum()    
+# print(s)
+
+# return max and min value
+
+# def ankit ():
+#     list = []
+#     user = int(input("enter how many no. you want = "))
+#     for i in range (user) :
+#         add = int(input(f"enter number {i} = "))
+#         list.append(add)
+
+#     print(list)
+#     maximum = max(list)
+#     minimum = min(list)
+#     print(f"maximum is {maximum} and minimum is {minimum}")
+
+# ankit( )
+
+# creare rwo list and return common elements
+
+def commom():
+    list1 = [1,2,3,4,5,6]
+    list2 = [9,5,7,8,0]
+
+    lst1 = set(list1)
+    lst2 = set(list2)
+
+    commomele = lst1.intersection(list2)
+    return commomele
+     
+a = commom()
+print(a)     

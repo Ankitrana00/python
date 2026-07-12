@@ -17,10 +17,38 @@
 
 # sum(5, 10)  
 
-def xyz(a, b):
-    a = 10
-    b = 20
-    c = a + b 
-    return 
-x = xyz(10 , 30)
-print(x)
+# global and local
+# def xyz(a, b):
+#     a = 10
+#     b = 20
+#     c = a + b 
+#     return c
+# x = xyz(10 , 30)
+# print(x)
+
+# odd even
+# def odd_even():
+#     num = int(input("enter a number: "))
+#     if num % 2 == 0:
+#         print("even", num)
+#     else:
+#         print("odd", num)
+#     return num
+
+# user = odd_even()
+# print(user)
+        
+
+# triangle
+def lines():
+    line = int(input("enter the numbers of lines= "))
+    for i in range (0 , line+1):
+        for j in range (i+1):
+            print ("*", end = " ")
+        print()
+    return f"the {line} no of lines are created "
+
+triangle = lines()
+print(triangle)
+         
+

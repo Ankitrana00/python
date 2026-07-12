@@ -1,0 +1,43 @@
+# # /printing strings seperately
+
+# string = "i love you"
+# l = len(string)
+# i = 0
+
+# while i< l: 
+#     print (string[i], end=" ")
+#     i = i + 1
+# print()
+
+# # unary minus (reverse string)
+# i = 1
+# l = len(string)
+# while i <= l:
+#     print(string[-i], end=" ")
+#     i += 1
+
+# #slicing reverse 
+# # string_name[start:stop:step]
+# # 
+
+# for i in string  [ :  : -1]:
+#     print(i, end=" ")
+
+# string repeat 
+# print ("python" * 3)
+
+# new = "ankit"
+# sliced = new[1:2:1]
+# print(sliced * 4)
+
+# strip
+# name = " ankit rana "
+# if name.strip() == "ankit rana":
+#     print("true")
+# else:
+#     print("false")
+
+# counting substring
+name = "ankit rana"
+count = name.count('a')
+print(count)
