@@ -9,32 +9,32 @@ def task():
 
     print(f"today's tasks are {tasks}")    
 
-while true:
+while True:
     operation = int(input("enter 1-add\n 2-update\n 3-delete\n 4-view\n 5--exit /stop/"))
     if operation == 1:
         add = input("enter the task you want to add = ")
-        tasks.append(add)
+        task.append(add)
         print(f"task {add} is added successfully")
 
     elif operation == 2:
         updateval= input("enter the name of the task you want to update = ")
-        if updateval in tasks :
+        if updateval in task :
             up = input ("enter the new task = ")
-            ind = tasks.index(updateval)
-            tasks[ind] = up 
-            print(f"update task {up}")
+            ind = task.index(updateval)
+            task[ind] = up 
+            print(f"update task to '{up}' ")
 
     elif operation == 3:
         deleteval = input("enter the task you want to delete = ")
-        if deleteval in the tasks:
+        if deleteval in task:
 
-            ind = tasks.index(deleteval)
-            del tasks[ind]
+            ind = task.index(deleteval)
+            del task[ind]
             print(f"task {deleteval} has been deleted = ")
 
     elif operation == 4:
-        print(f"total tasks = {len(tasks)}")
-        print(f"tasks = {tasks}")
+        print(f"total tasks = {len(task)}")
+        print(f"task = {task}")
 
     elif operation == 5:
         print(" thankyou exiting ")
